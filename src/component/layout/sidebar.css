@@ -1,0 +1,44 @@
+/* src/component/layout/Sidebar.css */
+
+.sidebar {
+  width: 220px;
+  height: 100vh;
+  background: #0f172a; /* dark blue like Figma */
+  color: #e5e7eb;
+  padding: 16px 12px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar-logo {
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  padding-left: 8px;
+}
+
+.sidebar-menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  flex: 1;
+}
+
+.sidebar-menu li {
+  padding: 10px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.2s;
+}
+
+.sidebar-menu li:hover {
+  background: #1e293b;
+}
+
+.sidebar-menu li.active {
+  background: #1d4ed8; /* active blue */
+  color: #ffffff;
+}

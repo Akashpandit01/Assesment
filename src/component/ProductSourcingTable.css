@@ -1,0 +1,62 @@
+
+.card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 10px;
+  border: 1px solid #e5e7eb;
+}
+
+.tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.tab {
+  border: none;
+  background: #f1f5f9;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.tab.active {
+  background: #0f172a;
+  color: #ffffff;
+}
+
+.ps-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+.ps-table th {
+  background: #0f172a;
+  color: #ffffff;
+  padding: 8px;
+  text-align: left;
+  font-weight: 600;
+}
+
+.ps-table td {
+  padding: 8px;
+  border-bottom: 1px solid #e5e7eb;
+  color: #0f172a;
+}
+
+.status-pill {
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 11px;
+  border: 1px solid #c7d2fe;
+  color: #1d4ed8;
+  background: #eef2ff;
+}
+
+.status-pill.done {
+  background: #1d4ed8;
+  color: #ffffff;
+  border-color: #1d4ed8;
+}

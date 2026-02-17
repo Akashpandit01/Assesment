@@ -1,0 +1,38 @@
+/* App.css */
+.app-container {
+  display: flex;
+  height: 100vh;
+}
+
+
+.main-content {
+  flex: 1;
+  padding: 20px;
+  background: #f5f7fb;
+}
+
+.stage-tabs {
+  display: flex;
+  gap: 10px;
+  margin: 10px 0;
+}
+
+.stage-tab {
+  padding: 8px 12px;
+  background: #e2e8f0;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  margin: 10px 0;
+}
+
+.content-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 15px;
+}

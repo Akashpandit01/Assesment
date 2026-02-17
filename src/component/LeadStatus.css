@@ -1,0 +1,58 @@
+
+
+.activity-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.activity-table th {
+  background: #0f172a;
+  color: white;
+  padding: 8px;
+  text-align: left;
+}
+
+.activity-table td {
+  padding: 8px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.status.qualified {
+  color: #16a34a;
+  font-weight: 600;
+}
+
+.status.clarity-pending {
+  color: #d97706;
+  font-weight: 600;
+}
+
+.status.disqualified {
+  color: #dc2626;
+  font-weight: 600;
+}
+
+.table-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.primary-btn {
+  background: #1d4ed8;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.secondary-btn {
+  background: #e5e7eb;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 20px;
+  cursor: pointer;
+}

@@ -1,0 +1,61 @@
+/* src/component/ProductTable.css */
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 12px;
+  margin-top: 12px;
+}
+
+.tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.tab {
+  border: none;
+  background: #f1f5f9;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.tab.active {
+  background: #1d4ed8;
+  color: white;
+}
+
+.product-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.product-table th {
+  background: #0f172a;
+  color: white;
+  padding: 8px;
+  text-align: left;
+}
+
+.product-table td {
+  padding: 8px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.table-footer {
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.primary-btn {
+  background: #1d4ed8;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+}
